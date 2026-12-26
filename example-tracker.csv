@@ -1,0 +1,2 @@
+exercise_code,site_code,record_category,required_count,recovered_count,elapsed_minutes,target_minutes,result
+FC-001,C1,appointment_stub,12,10,35,30,partial
